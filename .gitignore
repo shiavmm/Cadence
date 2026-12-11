@@ -1,0 +1,25 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build outputs
+frontend/dist/
+dist/
+build/
+*.tsbuildinfo
+
+# Local databases & env secrets
+*.db
+*.sqlite
+*.sqlite3
+.env
+backend/.env
+frontend/.env
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
